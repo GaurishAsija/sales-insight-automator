@@ -1,0 +1,14 @@
+# FastAPI web framework
+fastapi
+# ASGI server for running FastAPI
+uvicorn
+# Data analysis library used for CSV/XLSX parsing
+pandas
+# Enables multipart form uploads in FastAPI
+python-multipart
+# Google Gemini SDK
+google-generativeai
+# Loads variables from `.env`
+python-dotenv
+# Excel engine required by pandas for `.xlsx` files
+openpyxl
